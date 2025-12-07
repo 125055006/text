@@ -1,0 +1,8 @@
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/QTimer.dir
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/list_install_components.dir
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/install.dir
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/install/local.dir
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/QTimer_autogen_timestamp_deps.dir
+F:/Qt/QTimer/build/Desktop_Qt_6_8_2_MSVC2022_64bit-Debug/CMakeFiles/QTimer_autogen.dir
